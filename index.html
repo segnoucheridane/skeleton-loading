@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skeleton Loading</title>
+
+  
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <h1>Skeleton Loading</h1>
+    <p>Content placeholders appear instantly, then swap for real content when it loads.</p>
+    <button class="reload-btn" id="reload-btn">Reload demo</button>
+
+    <!-- ── Card grid ── -->
+    <p class="section-label">Card grid</p>
+    <div class="card-grid" id="card-grid" data-state="loading">
+
+      <!-- Skeleton placeholder cards (visible while loading) -->
+      <div class="skeleton-cards">
+        <div class="card">
+          <div class="skeleton card__image"></div>
+          <div class="card__body">
+            <div class="skeleton" style="height: 13px; width: 70%; margin-bottom: 9px;"></div>
+            <div class="skeleton" style="height: 11px; width: 100%; margin-bottom: 6px;"></div>
+            <div class="skeleton" style="height: 11px; width: 80%;"></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="skeleton card__image"></div>
+          <div class="card__body">
+            <div class="skeleton" style="height: 13px; width: 55%; margin-bottom: 9px;"></div>
+            <div class="skeleton" style="height: 11px; width: 100%; margin-bottom: 6px;"></div>
+            <div class="skeleton" style="height: 11px; width: 75%;"></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="skeleton card__image"></div>
+          <div class="card__body">
+            <div class="skeleton" style="height: 13px; width: 80%; margin-bottom: 9px;"></div>
+            <div class="skeleton" style="height: 11px; width: 100%; margin-bottom: 6px;"></div>
+            <div class="skeleton" style="height: 11px; width: 65%;"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Real cards (hidden while loading) -->
+      <div class="real-cards">
+        <div class="card">
+          <div class="card__image card__image--real"></div>
+          <div class="card__body">
+            <p class="card-title">The art of slowing down</p>
+            <p class="card-excerpt">Why deliberate pace leads to better outcomes in creative work.</p>
+            <span class="card-tag">Design</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card__image card__image--real"></div>
+          <div class="card__body">
+            <p class="card-title">Building systems that last</p>
+            <p class="card-excerpt">Principles for writing maintainable code from day one.</p>
+            <span class="card-tag">Engineering</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card__image card__image--real"></div>
+          <div class="card__body">
+            <p class="card-title">Data-driven storytelling</p>
+            <p class="card-excerpt">Turning raw numbers into narratives people care about.</p>
+            <span class="card-tag">Product</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ── Profile card ── -->
+    <p class="section-label">Profile card</p>
+    <div class="profile-wrap" id="profile-wrap" data-state="loading">
+
+      <!-- Skeleton profile -->
+      <div class="profile-card skeleton-profile">
+        <div class="skeleton avatar"></div>
+        <div class="profile-details">
+          <div class="skeleton" style="height: 14px; width: 60%;"></div>
+          <div class="skeleton" style="height: 12px; width: 40%;"></div>
+          <div class="skeleton" style="height: 11px; width: 100%;"></div>
+          <div class="skeleton" style="height: 11px; width: 85%;"></div>
+        </div>
+      </div>
+
+      <!-- Real profile -->
+      <div class="profile-card real-profile">
+        <div class="avatar avatar--real"></div>
+        <div class="profile-details">
+          <p class="profile-name">Isabel Torres</p>
+          <p class="profile-role">Senior Product Designer</p>
+          <p class="profile-bio">
+            Building intuitive interfaces at the intersection of data and empathy.
+            Previously at Stripe and Linear.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+  
+  <script src="script.js"></script>
+</body>
+</html>
